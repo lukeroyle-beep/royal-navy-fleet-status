@@ -1,8 +1,9 @@
 name: Weekly availability history candidate
 
 on:
-  schedule:
-    - cron: "30 6 * * 1"
+  # Paused 2026-12-18 while Sunday OSINT sweeps are paused (see #150). Uncomment to re-enable.
+  # schedule:
+  #   - cron: "30 6 * * 1"
   workflow_dispatch:
   push:
     branches:
